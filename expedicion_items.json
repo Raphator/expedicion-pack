@@ -1,0 +1,143 @@
+{
+  "format_version": 2,
+  "items": {
+    "minecraft:carrot_on_a_stick": [
+      {
+        "type": "definition",
+        "model": "minecraft:blaze_rod",
+        "bedrock_identifier": "expedicion:vara_fuego",
+        "display_name": "Vara de Fuego",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "vara_fuego",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_vara_fuego",
+          "display_handheld": true,
+          "allow_offhand": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:breeze_rod",
+        "bedrock_identifier": "expedicion:vara_hielo",
+        "display_name": "Vara de Hielo",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "vara_hielo",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_vara_hielo",
+          "display_handheld": true,
+          "allow_offhand": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:lightning_rod",
+        "bedrock_identifier": "expedicion:vara_tormenta",
+        "display_name": "Vara de Tormenta",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "vara_tormenta",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_vara_tormenta",
+          "display_handheld": true,
+          "allow_offhand": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:feather",
+        "bedrock_identifier": "expedicion:vara_viento",
+        "display_name": "Vara de Viento",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "vara_viento",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_vara_viento",
+          "display_handheld": true,
+          "allow_offhand": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:bone",
+        "bedrock_identifier": "expedicion:vara_veneno",
+        "display_name": "Vara de Veneno",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "vara_veneno",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_vara_veneno",
+          "display_handheld": true,
+          "allow_offhand": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:amethyst_shard",
+        "bedrock_identifier": "expedicion:vara_curacion",
+        "display_name": "Vara de Curación",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "vara_curacion",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_vara_curacion",
+          "display_handheld": true,
+          "allow_offhand": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:ender_eye",
+        "bedrock_identifier": "expedicion:vara_salto",
+        "display_name": "Vara de Salto",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "vara_salto",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_vara_salto",
+          "display_handheld": true,
+          "allow_offhand": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:fire_charge",
+        "bedrock_identifier": "expedicion:vara_meteoro",
+        "display_name": "Vara de Meteoro",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "vara_meteoro",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_vara_meteoro",
+          "display_handheld": true,
+          "allow_offhand": true
+        }
+      }
+    ]
+  }
+}
