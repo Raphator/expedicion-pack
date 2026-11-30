@@ -8,3 +8,9 @@ Pack de texturas del servidor de Minecraft **Expedición**.
 ![Varas mágicas](varas.png)
 
 Lote 1: las 8 varas mágicas (Fuego, Hielo, Tormenta, Viento, Veneno, Curación, Salto, Meteoro).
+
+Lote 2: los míticos (Pico del Abismo, Guadaña de la Muerte, Peto de la Última Esperanza, Estoque Relámpago, Ojo del Verdugo y su bala, Vara Estelar).
+
+![Míticos](miticos.png)
+
+Versión actual del pack de Java: `expedicion_rp_v2.zip`.

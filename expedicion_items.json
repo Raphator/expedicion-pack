@@ -137,6 +137,99 @@
           "display_handheld": true,
           "allow_offhand": true
         }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:end_rod",
+        "bedrock_identifier": "expedicion:vara_estelar",
+        "display_name": "Vara Estelar",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "vara_estelar",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_vara_estelar",
+          "display_handheld": true,
+          "allow_offhand": true
+        }
+      }
+    ],
+    "minecraft:netherite_pickaxe": [
+      {
+        "type": "definition",
+        "model": "minecraft:netherite_pickaxe",
+        "bedrock_identifier": "expedicion:pico_abismo",
+        "display_name": "Pico del Abismo",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "pico_abismo",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_pico_abismo",
+          "display_handheld": true,
+          "allow_offhand": true
+        }
+      }
+    ],
+    "minecraft:netherite_hoe": [
+      {
+        "type": "definition",
+        "model": "minecraft:netherite_hoe",
+        "bedrock_identifier": "expedicion:guadana_muerte",
+        "display_name": "Guadaña de la Muerte",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "guadana_muerte",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_guadana_muerte",
+          "display_handheld": true,
+          "allow_offhand": true
+        }
+      }
+    ],
+    "minecraft:golden_sword": [
+      {
+        "type": "definition",
+        "model": "minecraft:golden_sword",
+        "bedrock_identifier": "expedicion:estoque_relampago",
+        "display_name": "Estoque Relámpago",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "estoque_relampago",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_estoque_relampago",
+          "display_handheld": true,
+          "allow_offhand": true
+        }
+      }
+    ],
+    "minecraft:firework_star": [
+      {
+        "type": "definition",
+        "model": "minecraft:spectral_arrow",
+        "bedrock_identifier": "expedicion:bala_verdugo",
+        "display_name": "Bala del Verdugo",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "bala_verdugo",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_bala_verdugo",
+          "display_handheld": false,
+          "allow_offhand": true
+        }
       }
     ]
   }
