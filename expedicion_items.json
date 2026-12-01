@@ -154,6 +154,57 @@
           "display_handheld": true,
           "allow_offhand": true
         }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:white_harness",
+        "bedrock_identifier": "expedicion:silbato_cielo",
+        "display_name": "Silbato del Cielo",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "silbato_cielo",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_silbato_cielo",
+          "display_handheld": false,
+          "allow_offhand": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:skeleton_horse_spawn_egg",
+        "bedrock_identifier": "expedicion:silbato_espectral",
+        "display_name": "Silbato Espectral",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "silbato_espectral",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_silbato_espectral",
+          "display_handheld": false,
+          "allow_offhand": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:spyglass",
+        "bedrock_identifier": "expedicion:canon_cristal",
+        "display_name": "Cañón de Cristal",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "canon_cristal",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_canon_cristal",
+          "display_handheld": true,
+          "allow_offhand": true
+        }
       }
     ],
     "minecraft:netherite_pickaxe": [
@@ -228,6 +279,167 @@
         "bedrock_options": {
           "icon": "exp_bala_verdugo",
           "display_handheld": false,
+          "allow_offhand": true
+        }
+      }
+    ],
+    "minecraft:diamond_sword": [
+      {
+        "type": "definition",
+        "model": "minecraft:diamond_sword",
+        "bedrock_identifier": "expedicion:colmillo",
+        "display_name": "Colmillo de la Reina Araña",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "colmillo",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_colmillo",
+          "display_handheld": true,
+          "allow_offhand": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:diamond_sword",
+        "bedrock_identifier": "expedicion:glacial",
+        "display_name": "Hoja Glacial",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "glacial",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_glacial",
+          "display_handheld": true,
+          "allow_offhand": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:diamond_sword",
+        "bedrock_identifier": "expedicion:espada_vacio",
+        "display_name": "Espada del Vacío",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "espada_vacio",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_espada_vacio",
+          "display_handheld": true,
+          "allow_offhand": true
+        }
+      }
+    ],
+    "minecraft:netherite_sword": [
+      {
+        "type": "definition",
+        "model": "minecraft:netherite_sword",
+        "bedrock_identifier": "expedicion:vampirica",
+        "display_name": "Espada Vampírica",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "vampirica",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_vampirica",
+          "display_handheld": true,
+          "allow_offhand": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:netherite_sword",
+        "bedrock_identifier": "expedicion:colmillo_netherite",
+        "display_name": "Colmillo de la Reina Araña",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "colmillo",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_colmillo",
+          "display_handheld": true,
+          "allow_offhand": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:netherite_sword",
+        "bedrock_identifier": "expedicion:glacial_netherite",
+        "display_name": "Hoja Glacial",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "glacial",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_glacial",
+          "display_handheld": true,
+          "allow_offhand": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:netherite_sword",
+        "bedrock_identifier": "expedicion:espada_vacio_netherite",
+        "display_name": "Espada del Vacío",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "espada_vacio",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_espada_vacio",
+          "display_handheld": true,
+          "allow_offhand": true
+        }
+      }
+    ],
+    "minecraft:diamond_axe": [
+      {
+        "type": "definition",
+        "model": "minecraft:diamond_axe",
+        "bedrock_identifier": "expedicion:hacha_trueno",
+        "display_name": "Hacha del Trueno",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "hacha_trueno",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_hacha_trueno",
+          "display_handheld": true,
+          "allow_offhand": true
+        }
+      }
+    ],
+    "minecraft:netherite_axe": [
+      {
+        "type": "definition",
+        "model": "minecraft:netherite_axe",
+        "bedrock_identifier": "expedicion:hacha_trueno_netherite",
+        "display_name": "Hacha del Trueno",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "hacha_trueno",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_hacha_trueno",
+          "display_handheld": true,
           "allow_offhand": true
         }
       }
