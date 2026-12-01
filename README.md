@@ -13,7 +13,7 @@ Lote 2: los míticos (Pico del Abismo, Guadaña de la Muerte, Peto de la Última
 
 ![Míticos](miticos.png)
 
-Versión actual del pack de Java: `expedicion_rp_v4.zip`.
+Versión actual del pack de Java: `expedicion_rp_v5.zip`.
 
 Lote 3: los legendarios (15 objetos).
 
