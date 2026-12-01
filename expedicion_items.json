@@ -205,6 +205,40 @@
           "display_handheld": true,
           "allow_offhand": true
         }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:camel_spawn_egg",
+        "bedrock_identifier": "expedicion:silbato_camello",
+        "display_name": "Silbato del Desierto",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "silbato_camello",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_silbato_camello",
+          "display_handheld": false,
+          "allow_offhand": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:saddle",
+        "bedrock_identifier": "expedicion:silbato_corcel",
+        "display_name": "Silbato del Corcel",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "silbato_corcel",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_silbato_corcel",
+          "display_handheld": false,
+          "allow_offhand": true
+        }
       }
     ],
     "minecraft:netherite_pickaxe": [
@@ -221,6 +255,23 @@
         },
         "bedrock_options": {
           "icon": "exp_pico_abismo",
+          "display_handheld": true,
+          "allow_offhand": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:netherite_pickaxe",
+        "bedrock_identifier": "expedicion:pico",
+        "display_name": "Pico del Explorador",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "pico",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_pico",
           "display_handheld": true,
           "allow_offhand": true
         }
@@ -350,6 +401,23 @@
         },
         "bedrock_options": {
           "icon": "exp_vampirica",
+          "display_handheld": true,
+          "allow_offhand": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:netherite_sword",
+        "bedrock_identifier": "expedicion:veloz",
+        "display_name": "Hoja Veloz",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "veloz",
+          "index": 0
+        },
+        "bedrock_options": {
+          "icon": "exp_veloz",
           "display_handheld": true,
           "allow_offhand": true
         }
